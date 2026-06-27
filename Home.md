@@ -8,5 +8,5 @@ Si tratta di uno shooter open world, in cui il giocatore deve pilotare una navic
 
 - [[Funzionalità]]
 - [[Organizzazione e responsabilità delle classi + Persistenza]]
-- Utilizzo dell'IA
+- [[Utilizzo dell'IA]]
 

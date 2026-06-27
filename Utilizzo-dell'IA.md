@@ -1,4 +1,4 @@
-#UTILIZZO DELL'IA AI FINI DEL PROGETTO
+# UTILIZZO DELL'IA AI FINI DEL PROGETTO
 
 Le modalità con cui l'IA è stata utilizzata sono già illustrate nel README del progetto. Più specificatamente, la parte in cui c'è stato più bisogno di aiuto è quella delle classi che fanno parte del controller, in particolare riuscire a rendere coese GameInitializer, SceneManager e GameLoop. 
 

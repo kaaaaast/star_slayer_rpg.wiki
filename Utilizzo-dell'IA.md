@@ -1,5 +1,3 @@
-# UTILIZZO DELL'IA AI FINI DEL PROGETTO
-
 Le modalità con cui l'IA è stata utilizzata sono già illustrate nel README del progetto. Più specificatamente, la parte in cui c'è stato più bisogno di aiuto è quella delle classi che fanno parte del controller, in particolare riuscire a rendere coese GameInitializer, SceneManager e GameLoop. 
 
 Essendo argomenti nuovi per me, ho ricevuto supporto nella creazione dei file FXML e nella spiegazione di alcuni processi standard e best practices della programmazione (ad esempio classe GameLoop che estende AnimationTimer, standard di JavaFX), o ancora nella classe AudioManager come gestire le fonti audio tramite JavaFX.

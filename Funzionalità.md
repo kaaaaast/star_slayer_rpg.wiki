@@ -1,4 +1,4 @@
-# STATO ATTUALE DEL GIOCO:
+## STATO ATTUALE DEL GIOCO:
 
 Attualmente, il gioco prevede le seguenti funzionalità e meccaniche:
 - **Generazione Procedurale**: ad ogni partita, il mondo viene generato proceduralmente con un proprio seed unico, posizionando casualmente stelle e pianeti orbitanti attorno ad esse.
@@ -16,7 +16,7 @@ Attualmente, il gioco prevede le seguenti funzionalità e meccaniche:
 - **Interfaccia Grafica**: HUD con salute e carburante costantemente aggiornati, menù e schermate disponibili.
 
 
-# FUNZIONALITÀ FUTURE PREVISTE (alcune di queste sono già parzialmente implementate, alcune solo pensate per il futuro):
+## FUNZIONALITÀ FUTURE PREVISTE (alcune di queste sono già parzialmente implementate, alcune solo pensate per il futuro):
 
 - Asteroidi che vagano per lo spazio e rilasciano materiali alla distruzione.
 - MedKit e taniche di carburante sparse per il mondo che permettono di recuperare le risorse mancanti.

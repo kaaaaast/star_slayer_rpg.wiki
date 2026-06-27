@@ -4,7 +4,7 @@ Seguendo i principi SOLID, il progetto permette l'aggiunta di funzionalità con 
 È semplice tramite le classi ShipStats e ResourceStat creare classi di navicelle, perchè basta modificare le statistiche e le risorse iniziali e il resto del codice rimane invariato.
 
 2. Nuove risorse e statistiche:
-Essendo basati sull'enumerazione, è sufficiente aggiungere un valore all'enum, inizializzare il valore nella nave la gestione della nuova aggiunta sarà automatica.
+Essendo basati sull'enumerazione, è sufficiente aggiungere un valore all'enum, inizializzare il valore nella nave e la gestione della nuova aggiunta sarà automatica.
 
 3. Nuovi PickUp:
 Allo stesso modo, è sufficiente creare un nuovo DropType nell'enum apposito, definire l'effetto del nuovo oggetto e tutto il resto della logica rimane invariato.
